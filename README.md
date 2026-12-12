@@ -174,3 +174,7 @@ Source: [@claude.rishi ki post](https://www.instagram.com/p/DgM3cHSS841/) — "T
 93. [Bujiazi/MotionClone](https://github.com/Bujiazi/MotionClone) — 525 — MotionClone doosra version.
 94. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — ~88k — HeyGen ka HyperFrames.
 95. [zhuyansen/awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) — Awesome Claude video skills collection.
+
+## Claude Video Editor — @aiagencygirl post (2026-12-12)
+Source: https://www.instagram.com/p/DgQCk2Otieq/ ("Turn Claude into your video editor", 15 free GitHub repos)
+Repos named: yt-dlp, Whisper, FFmpeg Skill, Ghost Editor, Claude Shorts, Three.js Skills, Motion Skills, MotionClone, HyperFrames, Awesome Skills. Ye repos upar wali list (81-95) mein pehle se shamil hain.
