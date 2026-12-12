@@ -178,3 +178,12 @@ Source: [@claude.rishi ki post](https://www.instagram.com/p/DgM3cHSS841/) — "T
 ## Claude Video Editor — @aiagencygirl post (2026-12-12)
 Source: https://www.instagram.com/p/DgQCk2Otieq/ ("Turn Claude into your video editor", 15 free GitHub repos)
 Repos named: yt-dlp, Whisper, FFmpeg Skill, Ghost Editor, Claude Shorts, Three.js Skills, Motion Skills, MotionClone, HyperFrames, Awesome Skills. Ye repos upar wali list (81-95) mein pehle se shamil hain.
+
+## 5 FREE Claude Skills for Editors — @learn.withmeai reel (2026-12-12)
+Source: https://www.instagram.com/reel/DgzoGAXSTTe/
+1. Ghost Editor — raw video ko captions, B-roll aur 19 editing styles ke saath transform
+2. FFmpeg Skill — 41 video tools, computer par, no API key
+3. Anything2Explainer — topic do, explainer video voiceover + subtitles ke saath ready
+4. Claude Shorts — long YouTube videos se best moments, engaging Shorts
+5. Open Montage — 100+ tools, script se rendering tak complete workflow
+Note: Ghost Editor, FFmpeg Skill, Claude Shorts list mein pehle se hain. Anything2Explainer aur Open Montage naye hain, asal repo links verify karke add karne hain.
