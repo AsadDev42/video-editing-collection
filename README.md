@@ -187,3 +187,7 @@ Source: https://www.instagram.com/reel/DgzoGAXSTTe/
 4. Claude Shorts — long YouTube videos se best moments, engaging Shorts
 5. Open Montage — 100+ tools, script se rendering tak complete workflow
 Note: Ghost Editor, FFmpeg Skill, Claude Shorts list mein pehle se hain. Anything2Explainer aur Open Montage naye hain, asal repo links verify karke add karne hain.
+
+## AutoEdit — @elevenpercentprod reel (2026-12-16)
+Source: https://www.instagram.com/reel/Dgwt-K_yTzT/
+- **AutoEdit Content Creator Mode** (Eleven Percent / Devin Huynh) — Claude-powered Adobe Premiere Pro plugin. Talking-head, podcast, tutorial aur dialogue-heavy footage ka editable rough cut Premiere ke andar banata hai: silences/pauses, filler words, bad/repeated takes cut, stronger takes select. Captions, auto reframe, podcast multicam mode bhi hai. Free plan mein silence cutter, AI editing paid Creator plan se (lagbhag $166.86 pehla saal, renewal $292.32/year, 20 hours AI editing/month). Audio cloud par upload hota hai transcription ke liye, video computer par rehta hai. Site: https://www.autoeditai.net/creator-offer
